@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peblix - Sales Growth & Consulting</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">Peblix</div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="floating-decor">
+    <span class="heart">❤️</span>
+    <span class="sparkle">✨</span>
+    <span class="heart">💖</span>
+    <span class="sparkle">🌸</span>
+  </div>
+  <div class="hero-content" data-aos="fade-up">
+    <h1 class="playful-heading">Grow Your Sales & Shine Bright!</h1>
+    <p>We turn businesses into revenue-generating machines using psychology, strategy, and charm.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Get Free Audit</a>
+      <a href="#services" class="btn-secondary">Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services">
+  <h2 data-aos="fade-right">Our Services</h2>
+  <div class="service-cards">
+    <div class="card" data-aos="zoom-in">
+      <h3>Sales Acceleration</h3>
+      <p>Boost leads, conversions & customer trust with proven strategies.</p>
+    </div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="150">
+      <h3>Business Growth Consulting</h3>
+      <p>Fix revenue leaks & build scalable systems for consistent growth.</p>
+    </div>
+    <div class="card" data-aos="zoom-in" data-aos-delay="300">
+      <h3>Marketing Psychology</h3>
+      <p>Use emotional triggers & persuasion insights to win customers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about" data-aos="fade-left">
+  <h2>About Peblix</h2>
+  <p>We help businesses attract, convert & retain customers using data-driven strategies, psychology & market positioning. All while keeping the experience delightful & memorable.</p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2 data-aos="fade-up">Contact Us</h2>
+  <form id="contactForm" data-aos="fade-up" data-aos-delay="200">
+    <div class="input-group">
+      <input type="text" name="from_name" required>
+      <label>Your Name</label>
+    </div>
+    <div class="input-group">
+      <input type="text" name="business" required>
+      <label>Business Name</label>
+    </div>
+    <div class="input-group">
+      <input type="email" name="reply_to" required>
+      <label>Your Email</label>
+    </div>
+    <div class="input-group">
+      <input type="text" name="challenge" required>
+      <label>Your Biggest Challenge</label>
+    </div>
+    <button type="submit" class="btn-send">Send Message</button>
+    <p id="successMsg">Message sent successfully!</p>
+    <p id="errorMsg">Something went wrong. Try again.</p>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 Peblix. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+<script>
+  AOS.init({ duration: 1200, once: true });
+</script>
+</body>
+</html>
